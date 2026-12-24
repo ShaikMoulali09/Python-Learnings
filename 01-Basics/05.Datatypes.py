@@ -101,6 +101,7 @@ radius=float(input('Enter the radius of the circle:'))
 area_of_circle=3.14*radius**2
 print('area_of_circle',area_of_circle)
 
+#comapring the length of first_name and last_name
 if (len(first_name) > len(last_name)):
     print('first_name is longer than last_name')
 elif (len(first_name) < len(last_name)):

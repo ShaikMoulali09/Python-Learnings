@@ -12,6 +12,7 @@
 # triple quotes (''' or """) and can span multiple lines.
  
 print("Hello, World!")  # This is a single-line comment
+
 print("This is a multi-line comment example:")
 """this is a multi-line comment
 that spans multiple lines
