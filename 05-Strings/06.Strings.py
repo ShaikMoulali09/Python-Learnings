@@ -30,7 +30,7 @@ print('Hello,\nworld!')
 print('name\tage\tyear')
 print('Moulali\t20\t2006')
 print("we can only print backslash by doing this:\\")
-print("we can print double quotes under double quotes:\"(\\')\"")
+print("we can print double quotes under double quotes:\"(\\)\"")
 
 print("STRING FORMATTING")
 '''4.String formatting means putting values into text so Python can build a message that can change when the values change.'''
@@ -95,8 +95,8 @@ last_letter = language[last_index]
 print(last_letter)
 #SLICING
 print('first_three:',language[:3]) #pyt
-print('last_three:',language[-3:])
-print('last_three:',language[:3])
+print('last_three:',language[-3:]) #hon
+print('first_three:',language[:3]) #pyt
 #REVERSING
 print('language-reversed:',language[::-1])
 #SKIPPING
@@ -136,7 +136,7 @@ string9='Pythonprogrammingisbest'
 print('Pythonprogrammingisbest : isalpha = ',string9.isalpha())
 #10 isdecimal(): Checks if all characters in a string are decimal (0-9)
 num10='\u00B2'
-print('985626 isdecimal :',num10.isdecimal())
+print('\u00B2 isdecimal :',num10.isdecimal())
 #11 isdigit(): Checks if all characters in a string are numbers (0-9 and some other unicode characters for numbers)
 num11='\u00B2'
 print('\u00B2 isdigit:',num11.isdigit())
@@ -174,3 +174,62 @@ print(string23.startswith('pyth'))
 #24 replace() - replaces a substring with a given string
 string24='python programming is best'
 print(string24.replace('best','my favorite programming Language'))
+
+print("EXERCISES ON STRINGS")
+#1. Concatenate the string 'Thirty', 'Days', 'Of', 'Python' to a single string, 'Thirty Days Of Python'.
+string1 = 'Thirty'
+string2 = 'Days'
+string3 ='of'
+string4 = 'Python'
+space = ' '
+full_string = string1+space+string2+space+string3+space+string4
+print(full_string)
+
+#2. Concatenate the string 'Coding', 'For' , 'All' to a single string, 'Coding For All'.
+str1 = 'Coding'
+str2 = 'For'
+str3 = 'All'
+space=' '
+Full_string = str1+space+str2+space+str3
+print(Full_string)
+
+#3. Declare a variable named company and assign it to an initial value "Coding For All".
+company = Full_string
+
+#4. Print the variable company using print().
+print('Full_string :',company)
+
+#5. Print the length of the company string using len() method and print().
+print('length :',len(company))
+
+#6. Change all the characters to uppercase letters using upper() method.
+print('uppercase:',company.upper())
+
+#7. Change all the characters to lowercase letters using lower() method.
+print('Lowercase:',company.lower())
+
+#8. Use capitalize(), title(), swapcase() methods to format the value of the string Coding For All.
+print('capitalize :',company.capitalize())
+print('title :',company.title())
+print('swapcase :',company.swapcase())
+
+#9. Cut(slice) out the first word of Coding For All string.
+print('First word of \'Coding For All\':',company[:6])
+
+#10. Check if Coding For All string contains a word Coding using the method index, find or other methods.
+print('coding in company:',company.find('Coding'))
+print('coding in company:',company.index('Coding'))
+print('coding in company:','Coding' in company)
+print('coding in company:',company.startswith('Coding'))
+
+#11. Replace the word coding in the string 'Coding For All' to Python.
+print('replace coding:',company.replace('Coding','Python'))
+
+#12. Change "Python for Everyone" to "Python for All" using the replace method or other methods.
+everyone = "Python For Everyone"
+print('With replace:',everyone.replace('Python For Everyone','Python For All'))
+print('With slice operator:',everyone[:11]+'All')
+
+#13. Split the string 'Coding For All' using space as the separator (split()) .
+print()
+
