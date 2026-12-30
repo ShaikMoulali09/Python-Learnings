@@ -386,6 +386,7 @@ print('The area of a circle with radius{} is {:.0f} meters square'.format(radius
 8 // 6 = 1
 8 ** 6 = 262144'''
 
+
 a=8
 b=6
 print('addition:','{} + {} = {}'.format(a,b,a+b))
